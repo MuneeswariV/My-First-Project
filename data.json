@@ -1,0 +1,30 @@
+{
+    "projectName": "My Team Project",
+    "description": "This is my First HTML, CSS and JavaScript Project",
+    "teamName": "My Project Team",
+    "totalMembers": 4,
+    "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON"
+    ],
+    "members": [
+        {
+            "name": "Team Leader",
+            "role": "HTML Development"
+        },
+        {
+            "name": "Member 2",
+            "role": "CSS Design"
+        },
+        {
+            "name": "Member 3",
+            "role": "JavaScript Development"
+        },
+        {
+            "name": "Member 4",
+            "role": "Data Management"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial;
+}
+
+h1 {
+    color: blue;
+    font-size: 40px;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+p {
+    color: black;
+    font-size: 22px;
+}
